@@ -864,5 +864,29 @@
       "shop-images/other/upcycled-denim-tool-belt-pouch-56-2.jpeg",
       "shop-images/other/upcycled-denim-tool-belt-pouch-56-3.jpeg"
     ]
+  },
+  {
+    "id": 57,
+    "order": 57,
+    "slug": "upcycled-denim-shoulder-bag-no-57",
+    "name": "Upcycled Denim Shoulder Bag No. 57",
+    "meta_description": "This is a unique, handcrafted crossbody bag made from recycled denim jeans. It features adjustable shoulder strap and is perfect for everyday use.",
+    "description": "<p>Give your wardrobe a second life. Our signature shoulder bag is handcrafted from premium reclaimed denim, ensuring that every piece is as unique as the person wearing it. By choosing upcycled materials, you're keeping high-quality textiles out of landfills without sacrificing style.</p><ul><li>Sustainable Soul: Made from 100% recycled denim jeans.</li><li>Organized Interior: Three internal pockets to keep your phone and keys within reach.</li><li>The Size: At 11\" x 7\" x 1.5\" and the adjustable 1.5\" strap.</li></ul>",
+    "price": 45,
+    "sold": 1,
+    "color": "Blue",
+    "category": "Shoulder bags",
+    "gender": "Female",
+    "age_group": "Adult",
+    "size": "One Size",
+    "product_type": "Apparel & Accessories > Handbags, Wallets & Cases > Backpacks or Luggage & Bags > Shoulder Bags",
+    "paypal": "https://www.paypal.com/ncp/payment/GJEY5JR5FZC5A",
+    "images": [
+      "shop-images/bags/upcycled-denim-shoulder-bag-57-1.jpeg",
+      "shop-images/bags/upcycled-denim-shoulder-bag-57-2.jpeg",
+      "shop-images/bags/upcycled-denim-shoulder-bag-57-3.jpeg",
+      "shop-images/bags/upcycled-denim-shoulder-bag-57-4.jpeg",
+      "shop-images/bags/upcycled-denim-shoulder-bag-57-5.jpeg"
+    ]
   }
 ]
