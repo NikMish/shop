@@ -6,6 +6,7 @@
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
     "gatsby": "^5.16.1",
+    "gatsby-plugin-clarity": "^1.0.1",
     "gatsby-plugin-google-tagmanager": "^5.16.0",
     "gatsby-plugin-image": "^3.16.0",
     "gatsby-plugin-manifest": "^5.16.0",
